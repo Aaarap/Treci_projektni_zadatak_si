@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Membership</title>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="membership.html">Membership</a>
+            <a href="shop.html">Shop</a>
+        </nav>
+        <h1>Gym Membership</h1>
+
+        <div class="card add-member">
+            <h2>Add Member</h2>
+            <div class="form-group">
+                <input type="text" id="name" placeholder="First Name">
+                <input type="text" id="lastname" placeholder="Last Name">
+                <select id="membership">
+                    <option value="Monthly">Monthly</option>
+                    <option value="Yearly">Yearly</option>
+                </select>
+            </div>
+            <button id="addBtn">Add Member</button>
+        </div>
+
+        <div class="card">
+            <h2>Members</h2>
+            <ul id="memberList"></ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
